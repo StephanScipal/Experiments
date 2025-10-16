@@ -1,0 +1,15 @@
+/workspaces/Experiments/DadaistPoemApp/bin/Debug/net8.0/DadaistPoemApp
+/workspaces/Experiments/DadaistPoemApp/bin/Debug/net8.0/DadaistPoemApp.deps.json
+/workspaces/Experiments/DadaistPoemApp/bin/Debug/net8.0/DadaistPoemApp.runtimeconfig.json
+/workspaces/Experiments/DadaistPoemApp/bin/Debug/net8.0/DadaistPoemApp.dll
+/workspaces/Experiments/DadaistPoemApp/bin/Debug/net8.0/DadaistPoemApp.pdb
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/DadaistPoemApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/DadaistPoemApp.AssemblyInfoInputs.cache
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/DadaistPoemApp.AssemblyInfo.cs
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/DadaistPoemApp.csproj.CoreCompileInputs.cache
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/DadaistPoemApp.sourcelink.json
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/DadaistPoemApp.dll
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/refint/DadaistPoemApp.dll
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/DadaistPoemApp.pdb
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/DadaistPoemApp.genruntimeconfig.cache
+/workspaces/Experiments/DadaistPoemApp/obj/Debug/net8.0/ref/DadaistPoemApp.dll
